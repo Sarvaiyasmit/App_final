@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1095348093833",
+    "project_id": "campusgigs-c1844",
+    "storage_bucket": "campusgigs-c1844.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095348093833:android:2b20e066226fe23ab29758",
+        "android_client_info": {
+          "package_name": "com.example.app_final"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1095348093833-v14c1sev99fmlcj344dh652k0658vrhc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_final",
+            "certificate_hash": "e1077122348b4ce17e701d8aefce81dd1ebed893"
+          }
+        },
+        {
+          "client_id": "1095348093833-v9l96ne2j1i0uopd6a4kmdjj6odv7uuo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK0_Q8tOpVenDSeoRgn-3PHEL8ZO2tjig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1095348093833-v9l96ne2j1i0uopd6a4kmdjj6odv7uuo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,22 @@
+<resources>
+    <style name="Base.Theme.App_final" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Status bar is blue to blend with the app header -->
+        <item name="android:statusBarColor">@color/blue_primary</item>
+        <!-- White icons on blue status bar -->
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- Nav bar matches screen background -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <style name="Theme.App_final" parent="Base.Theme.App_final" />
+
+    <!-- Splash: fully white, no status bar -->
+    <style name="Theme.App_final.Splash" parent="Base.Theme.App_final">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

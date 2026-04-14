@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CampusGigs</string>
+    <string name="default_web_client_id">1095348093833-REPLACE_WITH_ACTUAL_CLIENT_ID.apps.googleusercontent.com</string>
+</resources>
